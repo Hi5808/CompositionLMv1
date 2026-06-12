@@ -2,8 +2,6 @@
 
 A fully local, open-source alternative to Google NotebookLM. Chat with your documents, generate mind maps, and get AI-powered insights — all running on your own hardware with no data leaving your machine.
 
-![CompositionLM screenshot](docs/screenshot.png)
-
 ---
 
 ## Features
